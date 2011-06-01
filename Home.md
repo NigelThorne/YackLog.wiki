@@ -12,3 +12,7 @@ Welcome to the YackLog wiki! Here you will find my list of Yaks to shave.
      * action (eg. cut current selection.. run shell script.. and paste result at cursor, type key combinations... etc.)
   * Treats each frame as a screen not a window... so whichever 
 * XMLEditor that uses schemas for highlighting, intellisence and autocomplete.
+* Generic grammer editor 
+   * that highlights based on grammar
+   * AutoCompletes and suggests based on grammar.
+  
