@@ -1,0 +1,1 @@
+XML Editor that uses schemas for highlighting, intellisence and autocomplete.
