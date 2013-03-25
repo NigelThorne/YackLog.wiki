@@ -2,7 +2,7 @@ Welcome to the YackLog wiki! Here you will find my list of Yaks to shave.
 
 * DRY SQL meta language
   * is to SQL what coffeescript is to JS. Could use erb .. 
-* KeyboardDrivenWindowManager Window manager that is keyboard driven].. 
+* "Window manager that is keyboard driven":KeyboardDrivenWindowManager .. 
   * Command and Conquer style window shortcut assignment.. 
      * CTRL WIN NUMBER assigns number to window. Win+Number focuses on window.  
   * uses Super/Windows key for all window manager actions. (maybe just StumpyWM configured? nicely)
