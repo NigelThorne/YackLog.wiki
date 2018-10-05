@@ -6,3 +6,7 @@
      * context (eg. always, or window with focus has certain title or belongs to certain process, etc.)
      * action (eg. cut current selection.. run shell script.. and paste result at cursor, type key combinations... etc.)
   * Treats each frame as a screen not a window... so whichever 
+
+
+
+Currently using WinSplitRevolution.
